@@ -38,7 +38,7 @@ Wide digital logic schematic strip with title block at bottom right.
 - **Words (OCR):** 31 in 29 lines: DecisteR · 7404 · DNTEOL · LNE · REGSTER · LINE FROK · XTATus REA D · ceutol · LINE · FROM · T4OC · READOUT
 - **Wiring (first pass):** 57 connected wire groups from 431 runs, 2 dotted junctions; labelled ends: 259 mm → READOUT; 129 mm → MAAD, STATUS; 101 mm → 27 23, Ie; 101 mm → 7404; 24 mm → SIUS
 
-Every curve, box, word and wire group: [19xx - 749-02-001 - STATUS CONTROL AND MEMORY CANCEL SCHEMATIC - ISS 2 (traced).json](../SCHEMATICS/19xx%20-%20749-02-001%20-%20STATUS%20CONTROL%20AND%20MEMORY%20CANCEL%20SCHEMATIC%20-%20ISS%202%20(traced).json) (the CAD file: `19xx - 749-02-001 - STATUS CONTROL AND MEMORY CANCEL SCHEMATIC - ISS 2 (traced).dxf`).
+Every curve, box, word and wire group: [19xx - 749-02-001 - STATUS CONTROL AND MEMORY CANCEL SCHEMATIC - ISS 2 (traced).json](../SCHEMATICS/19xx%20-%20749-02-001%20-%20STATUS%20CONTROL%20AND%20MEMORY%20CANCEL%20SCHEMATIC%20-%20ISS%202%20%28traced%29.json) (the CAD file: `19xx - 749-02-001 - STATUS CONTROL AND MEMORY CANCEL SCHEMATIC - ISS 2 (traced).dxf`).
 
 ## Full text
 
